@@ -30,7 +30,7 @@ export default function HistoryList({ records, onDelete, onDeleteAll }: HistoryL
         {records.map((record) => (
           <li
             key={record.id}
-            className="flex items-center justify-between gap-3 rounded-xl border border-slate-700 bg-slate-800/50 p-4"
+            className="flex items-center justify-between gap-3 rounded-xl border border-slate-700/80 bg-slate-800/60 p-4 shadow-md shadow-indigo-950/10 transition-colors hover:border-slate-600"
           >
             <div className="min-w-0 flex-1">
               <p className="font-medium text-slate-200">
@@ -44,6 +44,7 @@ export default function HistoryList({ records, onDelete, onDeleteAll }: HistoryL
             <button
               type="button"
               onClick={() => onDelete(record.id)}
+              aria-label={`${formatDisplayDate(record.sleepDate)}の履歴を削除`}
               className="min-h-[44px] shrink-0 rounded-lg border border-red-800/50 px-4 py-2 text-sm text-red-400 transition-colors hover:bg-red-900/30"
             >
               削除
