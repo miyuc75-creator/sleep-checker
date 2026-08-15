@@ -8,10 +8,14 @@ interface SleepResultProps {
 
 export default function SleepResult({ displayText, onSave, canSave }: SleepResultProps) {
   return (
-    <section className="rounded-xl border border-slate-700 bg-slate-800/50 p-6 text-center">
-      <h2 className="mb-4 text-sm font-medium text-slate-400">今日の睡眠時間</h2>
+    <section className="rounded-xl border border-slate-700/80 bg-slate-800/60 p-6 text-center shadow-lg shadow-indigo-950/20">
+      <h2 className="mb-4 text-sm font-medium tracking-wide text-slate-400 uppercase">
+        今日の睡眠時間
+      </h2>
       {displayText ? (
-        <p className="text-4xl font-bold text-white sm:text-5xl">{displayText}</p>
+        <p className="bg-gradient-to-r from-blue-200 to-indigo-200 bg-clip-text text-4xl font-bold text-transparent sm:text-5xl">
+          {displayText}
+        </p>
       ) : (
         <p className="text-lg text-slate-500">就寝・起床時間を入力して計算してください</p>
       )}
